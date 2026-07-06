@@ -22,3 +22,11 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# AI tooling
+CLAUDE.md
+.claude/
+AGENTS.md
+
+# VS code config files
+.vscode
